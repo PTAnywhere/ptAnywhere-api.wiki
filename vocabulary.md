@@ -32,5 +32,5 @@ When possible, existing vocabulary from the [registry](https://registry.tincanap
  * _registration_
   * Description: session id associated to the use
  * _extensions_
-  * _endpoints_
-   * Description: Array of two devices (represented by their URI) which are connected by a link.
+   * _endpoints_
+     * Description: Array of two devices (represented by their URI) which are connected by a link.
