@@ -17,3 +17,7 @@ If you choose this approach, use the following command:
 
 Please, note that you need to [configure your web server](http://www.mkyong.com/maven/how-to-deploy-maven-based-war-file-to-tomcat/) before using the tomcat deployment command shown above.
 If you are using Tomcat6, you might need to [consider this too](http://stackoverflow.com/questions/8726987/cant-access-tomcat-6-manager-app).
+
+***
+
+__Problems with missing dependencies?__ Check [this page](Missing-dependencies).
