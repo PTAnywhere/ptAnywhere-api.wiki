@@ -1,5 +1,5 @@
 # PTAnywhere-api wiki
 
- * [Building the project](building)
- * [Missing dependencies](missing-dependencies)
+ * [Building the project](Build-application)
+ * [Missing dependencies](Missing-dependencies)
  * [Vocabulary for the recorded interactions](vocabulary)
