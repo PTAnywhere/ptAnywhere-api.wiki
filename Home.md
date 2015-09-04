@@ -1,4 +1,5 @@
 # PTAnywhere-api wiki
 
-Currently we have the following documentation:
+ * [Building the project](building)
+ * [Missing dependencies](missing-dependencies)
  * [Vocabulary for the recorded interactions](vocabulary)
