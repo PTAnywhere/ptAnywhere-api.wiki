@@ -7,8 +7,11 @@ References:
 
 # Verbs
  * _initialized_
-  * Description: Session is started.
-  * URI: http://ict-forge.eu/widget/packerTracer
+  * Description: Widget or command line session is started.
+  * URI: http://adlnet.gov/expapi/verbs/initialized
+ * _terminated_
+  * Description: Command line session is ended (i.e., the dialog is closed).
+  * URI: http://adlnet.gov/expapi/verbs/terminated
  * _created_
   * Description: Creation of a device or a link in the network map.
   * URI: http://activitystrea.ms/schema/1.0/create
