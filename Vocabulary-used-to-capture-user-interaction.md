@@ -2,6 +2,9 @@ This page explains the format of the data stored to record user interactions wit
 This data is stored using the [Tin Can API](http://tincanapi.com).
 When possible, existing vocabulary from the [registry](https://registry.tincanapi.com) has been used.
 
+References:
+ * [Best practices](http://blog.saltbox.com/blog/2012/11/28/making-statements-tin-can-api-best-practices/)
+
 # Verbs
  * _initialized_
   * Description: Session is started.
