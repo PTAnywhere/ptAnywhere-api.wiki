@@ -51,22 +51,22 @@ References:
   * Description: PTAnywhere specific information related to this specific usage.
   * http://pt-anywhere.kmi.open.ac.uk/extensions/device/type
     * Description: Type of device.
-    * _Example_: ``pcDevice``
+    * Example: ``pcDevice``
   * http://pt-anywhere.kmi.open.ac.uk/extensions/device/name
     * Description: Name of device.
-    * _Example_: ``PC0``
+    * Example: ``PC0``
   * http://pt-anywhere.kmi.open.ac.uk/extensions/device/uri
     * Description: URI of the device in the web application.
-    * _Example_: ``http://192.168.34.202:8080/api/v1/sessions/FsKBvJz2QJ6ZqFenNrUXuw--/devices/6_XQ47bDTs.aEov.uV4d4g--/``
+    * Example: ``http://192.168.34.202:8080/api/v1/sessions/FsKBvJz2QJ6ZqFenNrUXuw--/devices/6_XQ47bDTs.aEov.uV4d4g--/``
   * http://pt-anywhere.kmi.open.ac.uk/extensions/device/position
     * Description: Position of the device in the application.
-    * _Example_: ``{ "x": 1.10, "y": 10.2 }``
+    * Example: ``{ "x": 1.10, "y": 10.2 }``
   * http://pt-anywhere.kmi.open.ac.uk/extensions/device/link/uri
     * Description: URI of the link in the web application.
-    * _Example_: ``http://192.168.34.202:8080/api/v1/sessions/FuTzAesoRdm8gb7QVt2Yqw--/links/dn2ODbueTo2csHaCCQaaHQ--``
+    * Example: ``http://192.168.34.202:8080/api/v1/sessions/FuTzAesoRdm8gb7QVt2Yqw--/links/dn2ODbueTo2csHaCCQaaHQ--``
   * http://pt-anywhere.kmi.open.ac.uk/extensions/endpoints
     * Description: Endpoints of a link.
-    * _Example_: ``[ { "device": "Switch0", "port": "FastEthernet0/3" }, { "device": "MySwitch", "port": "FastEthernet0/9" } ]``
+    * Example: ``[ { "device": "Switch0", "port": "FastEthernet0/3" }, { "device": "MySwitch", "port": "FastEthernet0/9" } ]``
 
 # Context
  * _registration_
