@@ -35,17 +35,14 @@ References:
   * Description: a device in the network
   * URI: http://ict-forge.eu/widget/packerTracer/{device-type}
   * Type: http://adlnet.gov/expapi/activities/simulation
-  * Parent activity: _Widget_
  * _Link_
   * Description: a link between two devices
   * URI: http://ict-forge.eu/vocab/activities/link
   * Type: http://adlnet.gov/expapi/activities/simulation
-  * Parent activity: _Widget_
  * _Command line_
   * Description: A command line session within a device
   * URI: [Widget URI]/device/[has of the device name]/console
   * Type: http://ict-forge.eu/vocab/activities/command-line
-  * Parent activity: _Widget_
 
 # Context
  * _registration_
