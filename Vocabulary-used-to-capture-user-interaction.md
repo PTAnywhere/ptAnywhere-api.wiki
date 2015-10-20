@@ -28,19 +28,27 @@ References:
 
 # Activities
  * _Widget_
-  * Description: Use of a widget
-  * URI: http://ict-forge.eu/widget/packerTracer
+  * Description: Use of a PTAnywhere widget
+  * URI: Widget URI
+  * Type: http://adlnet.gov/expapi/activities/simulation
  * _Device_
   * Description: a device in the network
-  * URI: Device URI
-  * Type: http://ict-forge.eu/widget/packerTracer/{device-type}
+  * URI: http://ict-forge.eu/widget/packerTracer/{device-type}
+  * Type: http://adlnet.gov/expapi/activities/simulation
+  * Parent activity: _Widget_
  * _Link_
   * Description: a link between two devices
-  * URI: Link URI
+  * URI: http://ict-forge.eu/vocab/activities/link
+  * Type: http://adlnet.gov/expapi/activities/simulation
+  * Parent activity: _Widget_
+ * _Command line_
+  * Description: A command line session within a device
+  * URI: [Widget URI]/device/[has of the device name]/console
+  * Type: http://ict-forge.eu/vocab/activities/command-line
+  * Parent activity: _Widget_
 
 # Context
  * _registration_
   * Description: session id associated to the use
- * _extensions_
-   * _endpoints_
-     * Description: Array of two devices (represented by their URI) which are connected by a link.
+ * _context activities_
+   * _parent_: _Device_, _Link_ and _Command line_ are subactivities of the widgets where they are embedded.
