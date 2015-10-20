@@ -21,6 +21,10 @@ References:
  * _updated_
   * Description: Updating details of a device or a link in the network map.
   * URI: http://activitystrea.ms/schema/1.0/update
+ * _used_
+  * Description: Using command line.
+  * URI: http://activitystrea.ms/schema/1.0/use
+ 
 
 # Activities
  * _Widget_
