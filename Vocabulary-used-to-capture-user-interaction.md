@@ -48,7 +48,7 @@ References:
  * _response_
   * Description: A String which is the main outcome of the associated activity.
  * _extensions_
-  * Description: PTAnywhere specific information related to this specific usage.
+  * Description: PTAnywhere specific information.
   * http://pt-anywhere.kmi.open.ac.uk/extensions/device/type
     * Description: Type of device.
     * Example: ``pcDevice``
