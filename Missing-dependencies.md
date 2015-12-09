@@ -10,6 +10,9 @@ In the meantime, you can install their latest jar in your local maven repository
     mvn install:install-file -Dfile=tincan-0.7.0.jar -DgroupId=com.rusticisoftware -DartifactId=tincan -Dversion=0.7.0 -Dpackaging=jar
 
 __Ptipc__ is a Java library made by Cisco to communicate with their Packet Tracer using IPC (Inter-Process Communication).
-The bad news: I do not have the intellectual property about this piece of software and therefore I cannot share it.
+You [can download the source files](https://www.netacad.com/documents/300006/79854334/Java+IPC+Framework+Linux+source+for+Packet+Tracer+6.0.1.gz/e5d76bdd-a868-4a36-b484-12f0f54a5715) from the [Cisco Networking Academy](https://www.netacad.com) forum (providing you are registered there).
+
+The bad news: I made some changes both in _ptipc's_ _pom.xml_ and source.
+While you should be able to adapt the _pom.xml_, I cannot share the changes I made in the code because I do not have the intellectual property of this piece of software.
 Hopefully this will change in the future.
-In the meantime, you can find the unmavenized [source files](https://www.netacad.com/documents/300006/79854334/Java+IPC+Framework+Linux+source+for+Packet+Tracer+6.0.1.gz/e5d76bdd-a868-4a36-b484-12f0f54a5715) in the [Cisco Networking Academy](https://www.netacad.com) forum.
+In the meantime, you can contact me if you find any related problem.
