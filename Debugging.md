@@ -1,4 +1,4 @@
-To look for possible memory leaks, I am using VisualVM.
+To look for possible memory leaks, I am using VisualVM (it comes with JDK).
 
 To enable remote connection, I have done the following in the web server:
   * Created a _jstatd.all.policy_ file:
