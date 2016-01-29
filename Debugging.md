@@ -3,6 +3,7 @@ This page describes interesting tools and articles to fix bugs or improve the we
 # Java memory
 * [10 points about Java Heap Space or Java Heap Memory](http://javarevisited.blogspot.co.uk/2011/05/java-heap-space-memory-size-jvm.html)
 * [OutOfMemory](http://www.kdgregory.com/index.php?page=java.outOfMemory)
+* [Simple procedure to debug memory leaks](http://stackoverflow.com/a/10636703)
 * [Book recommended in different articles](http://www.amazon.com/Java-Performance-Definitive-Scott-Oaks-ebook/dp/B00JLTOZVQ/ref=mt_kindle?_encoding=UTF8&me=)
 
 # jmap and jhat
